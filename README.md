@@ -16,4 +16,4 @@ apt update && pkg install wget -y && wget https://raw.githubusercontent.com/xiv3
 
 # Run
 
-./win10
+win10
